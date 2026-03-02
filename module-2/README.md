@@ -15,3 +15,9 @@ To track my evolution, build discipline, and create a transparent record of my t
 
 This is not just code.  
 This is my transformation.
+
+##  Current Focus
+- Python fundamentals
+- Backend logic
+- Git & professional workflow
+- Building discipline as a developer
